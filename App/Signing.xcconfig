@@ -1,0 +1,6 @@
+// Signs for running on this Mac only. A file named Local.xcconfig next to this one,
+// which is not in the repository, can set DEVELOPMENT_TEAM and CODE_SIGN_IDENTITY.
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+#include? "Local.xcconfig"
