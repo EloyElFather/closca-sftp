@@ -39,6 +39,7 @@ You do this once per version.
 ## Good to know
 
 - **SFTP only.** No FTP, FTPS, S3 or WebDAV.
+- **In English, Spanish and Catalan.** It follows the language of your Mac.
 - **Saved passwords** go to the macOS keychain. After an update, macOS asks for your Mac password once before the app can read them.
 - **Your `~/.ssh/config`** is read for host, user, port, keys, algorithms and one jump host. Options that run a command or open a tunnel, such as `ProxyCommand` or forwardings, are not applied; the log of the connection says so.
 - **To check a download**, compare `shasum -a 256` of the `.dmg` with the value in the release notes. The same value is in the annotation of the git tag.
