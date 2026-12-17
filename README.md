@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="App/SFTPClient/Assets.xcassets/AppIcon.appiconset/icon-256.png" width="128" height="128" alt="Closca SFTP icon">
+</p>
+
 # Closca SFTP
 
 Dual-pane SFTP client for macOS. Native and open source.
