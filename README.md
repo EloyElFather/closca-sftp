@@ -3,9 +3,9 @@
   <h1>Closca SFTP</h1>
   <p>Dual-pane SFTP client for macOS. Native and open source.</p>
   <p>
-    <a href="https://github.com/EloyElFather/closca-sftp/releases/latest"><img src="https://img.shields.io/github/v/release/EloyElFather/closca-sftp?style=flat-square&label=download" alt="Latest release"></a>
+    <a href="https://github.com/eloyrastrero/closca-sftp/releases/latest"><img src="https://img.shields.io/github/v/release/eloyrastrero/closca-sftp?style=flat-square&label=download" alt="Latest release"></a>
     <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-lightgrey?style=flat-square" alt="macOS, Apple Silicon">
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/EloyElFather/closca-sftp?style=flat-square" alt="License"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/eloyrastrero/closca-sftp?style=flat-square" alt="License"></a>
   </p>
 </div>
 
@@ -19,12 +19,12 @@ It connects with the `ssh` that comes with macOS, so your keys, agent, `known_ho
 
 ## Install
 
-**Download.** Get the `.dmg` from [Releases](https://github.com/EloyElFather/closca-sftp/releases/latest), open it and drag Closca to Applications.
+**Download.** Get the `.dmg` from [Releases](https://github.com/eloyrastrero/closca-sftp/releases/latest), open it and drag Closca to Applications.
 
 **Or with Homebrew.**
 
 ```
-brew tap eloyelfather/closca && brew trust eloyelfather/closca && brew install closca-sftp
+brew tap eloyrastrero/closca && brew trust eloyrastrero/closca && brew install closca-sftp
 ```
 
 ### The first time you open it
@@ -49,7 +49,7 @@ You do this once per version.
 You need Xcode. Tested with Xcode 27.
 
 ```
-git clone https://github.com/EloyElFather/closca-sftp.git
+git clone https://github.com/eloyrastrero/closca-sftp.git
 cd closca-sftp
 scripts/package.sh
 ```
@@ -62,7 +62,7 @@ See [SECURITY.md](SECURITY.md) to report a vulnerability and for what the app do
 
 ## Contributing
 
-Bug reports and ideas are welcome in the [issues](https://github.com/EloyElFather/closca-sftp/issues). I don't take code changes from outside for now.
+Bug reports and ideas are welcome in the [issues](https://github.com/eloyrastrero/closca-sftp/issues). I don't take code changes from outside for now.
 
 ## License
 
