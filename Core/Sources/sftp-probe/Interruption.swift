@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// Ends the program in order, whether a signal tells it to end or it ends by itself.

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// What the askpass helper sends to the application (version 2): the byte after the version says which of its roles it plays.
 ///
 /// The role comes from how `ssh` ran the helper, never from a text: a question of `ssh` can carry what the server wrote.

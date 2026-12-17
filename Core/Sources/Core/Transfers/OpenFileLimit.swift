@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Darwin
 
 /// How many files the program may have open at once.

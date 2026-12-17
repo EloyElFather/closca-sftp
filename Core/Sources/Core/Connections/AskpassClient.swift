@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Darwin
 
 /// The side of the askpass channel that asks: what the helper `ssh` runs does with its question or with the key of the server.

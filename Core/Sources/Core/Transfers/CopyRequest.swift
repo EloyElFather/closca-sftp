@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// One file to copy between a folder of this Mac and a folder of the server, in one direction.
 public struct CopyRequest: Sendable {
     /// Which way the file goes.

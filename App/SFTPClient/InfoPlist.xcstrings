@@ -82,6 +82,29 @@
         }
       }
     },
+    "NSHumanReadableCopyright" : {
+      "comment" : "Copyright (human-readable)",
+      "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copyright © 2026 Eloy Rastrero.\nProgramari lliure sota la GNU GPLv3.\nSense cap garantia."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copyright © 2026 Eloy Rastrero.\nFree software under the GNU GPLv3.\nNo warranty."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copyright © 2026 Eloy Rastrero.\nSoftware libre bajo la GNU GPLv3.\nSin ninguna garantía."
+          }
+        }
+      }
+    },
     "NSNetworkVolumesUsageDescription" : {
       "comment" : "Privacy - Network Volumes Usage Description",
       "localizations" : {

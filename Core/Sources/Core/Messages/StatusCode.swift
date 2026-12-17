@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The result code of a STATUS response.
 ///
 /// It keeps any value the server sends, including codes this client has no name for.

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Core
 
 /// What the program shows for a question of `ssh`, and how it takes the answer.

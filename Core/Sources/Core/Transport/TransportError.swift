@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// An error thrown when the pipes to the process fail.
 public enum TransportError: Error, Equatable {
     /// The transport was closed, or the process closed its end of the pipe.

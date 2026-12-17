@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// A name and its data, as sent in VERSION extensions and in extended attributes.
 public struct ExtensionPair: Equatable, Sendable {
     public var name: [UInt8]

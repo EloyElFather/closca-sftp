@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The lines of the log of a connection, the last ones: up to 5,000 lines and 1 MiB of text unless told otherwise.
 ///
 /// A server can have `ssh` write as much as it likes, so the oldest lines are left out

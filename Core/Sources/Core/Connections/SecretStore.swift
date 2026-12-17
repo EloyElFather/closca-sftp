@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// What a secret is saved for: the password of an account on a server, or the passphrase of a key of this Mac.

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Dispatch
 
 /// How many data bytes may be in flight at once: twice what the link holds, between a quarter of a mebibyte and four.

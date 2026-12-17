@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// How the rows of a pane are sorted: what leads to a directory first, then by one column.

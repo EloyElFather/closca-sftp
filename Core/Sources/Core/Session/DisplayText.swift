@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 extension String {
     /// Creates text that is safe to show from bytes sent by the server.
     ///

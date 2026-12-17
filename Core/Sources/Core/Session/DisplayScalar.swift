@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Tells apart the characters that do not show as what they are, for every text a person reads or types.
 public enum DisplayScalar {
     /// Tells whether a character is a control: U+0000 to U+001F, U+007F, and U+0080 to U+009F.

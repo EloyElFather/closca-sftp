@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Counts how many times each question has been asked during a connection.
 ///
 /// It remembers a limited number of questions: a server can make `ssh` ask as many

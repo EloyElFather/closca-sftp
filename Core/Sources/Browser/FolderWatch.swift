@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Tells when the rows of a directory change, until it is cancelled or let go of.
 public final class FolderWatch: Sendable {
     private let stop: @Sendable () -> Void

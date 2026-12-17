@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// What a packet loop asks for and hands over. It is called only on the loop's own thread, one call at a time.
 public protocol PacketLoopDelegate: AnyObject, Sendable {
     /// Returns the next packet to write, without its length, or `nil` if nothing may be written now.

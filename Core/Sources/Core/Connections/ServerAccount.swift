@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// An account on a server with all its parts known: `user@host:port`.
 ///
 /// It is what a target turns into once nothing is left for `ssh` to choose, and what a saved

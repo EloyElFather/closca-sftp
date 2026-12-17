@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Core
 
 /// Turns a file name into the text a person sees, and tells which names look the same.

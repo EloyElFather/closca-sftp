@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Where to connect: a host, with an optional user and port, checked to be safe to hand to `ssh`.
 ///
 /// The rules are stricter than those of `ssh`. A leading `-` would be read as an option, and

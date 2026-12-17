@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Reads values, in order, from the bytes of an SFTP packet.
 public struct ByteReader {
     private let bytes: [UInt8]

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// What the program was asked to do on its command line.
 enum Command: Equatable {
     /// List a folder of this Mac through its own SFTP server.

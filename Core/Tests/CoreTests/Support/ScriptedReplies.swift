@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 @testable import Core
 
 /// The VERSION a server of protocol version 3 sends, without extensions.

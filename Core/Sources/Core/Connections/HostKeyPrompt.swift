@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// What `ssh` says when it asks whether to trust the key of a server it does not know.
 ///
 /// Every line of the question is in one of the fields: what is shown to the person

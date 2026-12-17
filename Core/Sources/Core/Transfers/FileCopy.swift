@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Darwin
 
 /// The bytes of one file still to ask for or to send, and those asked or sent with no answer yet.

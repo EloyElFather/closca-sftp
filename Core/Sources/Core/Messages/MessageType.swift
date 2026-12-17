@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The first byte of an SFTP v3 packet, which says what kind of message it is.
 enum MessageType: UInt8 {
     case initialize = 1

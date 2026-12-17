@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// What a person replied to a question of `ssh`.
 ///
 /// It shows only which reply it is when printed or dumped, never what was typed.

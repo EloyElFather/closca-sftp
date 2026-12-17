@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Text from outside, written into a line of the log that the program writes.
 public enum LogText {
     /// The most Unicode scalars of a quoted text that are kept, half from its beginning and half from its end.

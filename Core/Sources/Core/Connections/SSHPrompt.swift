@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// A question `ssh` asks through the askpass helper, sorted by what it is about.
 ///
 /// The texts are bytes as `ssh` wrote them, and part of them comes from the server:

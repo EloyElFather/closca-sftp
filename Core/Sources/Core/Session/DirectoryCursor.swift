@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// A directory open on the server, read a part at a time with `SFTPSession.readDirectory(_:priority:)`.
 public struct DirectoryCursor: Sendable {
     /// The handle the server gave the directory.

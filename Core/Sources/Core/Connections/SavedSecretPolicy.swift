@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Decides, for a question of `ssh`, whether a saved secret is sent without asking, and what the question offers.
 enum SavedSecretPolicy {
     typealias Notice = PromptRequest.Notice

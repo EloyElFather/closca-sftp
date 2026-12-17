@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Builds an SFTP packet by appending values as bytes.
 public struct ByteWriter {
     /// The bytes written so far.

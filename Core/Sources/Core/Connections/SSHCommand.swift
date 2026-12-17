@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// The files `ssh` looks up the keys of servers in: the app gives the usual ones, a test its own.

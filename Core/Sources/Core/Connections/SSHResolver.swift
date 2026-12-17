@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// Reads once what the configuration of `ssh` says about a place, with `ssh -G`, and binds it to a closed list.

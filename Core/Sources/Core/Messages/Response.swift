@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// A message sent from the server to the client.
 ///
 /// Everything in it comes from the server and is kept as bytes.

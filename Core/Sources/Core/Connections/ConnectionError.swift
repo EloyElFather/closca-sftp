@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The error thrown when a connection through `ssh` could not be established.
 public struct ConnectionError: Error, Equatable, Sendable {
     /// Why the connection could not be established.

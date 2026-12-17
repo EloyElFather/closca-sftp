@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// One entry of a NAME response: a file and its attributes.
 public struct NameEntry: Equatable, Sendable {
     /// The name as sent by the server, not validated: it may be a full path, `.` or `..`.

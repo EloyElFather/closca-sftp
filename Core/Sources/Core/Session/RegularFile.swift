@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Darwin
 
 /// Reads a whole file of this Mac that another program may have written, and only if it is a regular file.

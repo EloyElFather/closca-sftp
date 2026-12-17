@@ -1,4 +1,7 @@
 #!/bin/zsh
+# Copyright (C) 2026 Eloy Rastrero
+# SPDX-License-Identifier: GPL-3.0-only
+#
 # Builds a release of the app from a clean clone of a commit and packs it in a disk image.
 #
 # Usage: scripts/package.sh [commit or tag]     (default: HEAD)
@@ -74,6 +77,9 @@ echo "Packing"
 mkdir "$work/image"
 ditto "$app" "$work/image/$app:t"
 ln -s /Applications "$work/image/Applications"
+# The license of the commit that was built, with an extension so that a double click opens it.
+[[ -f "$work/source/LICENSE" ]] || fail "the license is not in the source"
+cp "$work/source/LICENSE" "$work/image/LICENSE.txt"
 hdiutil create -quiet -volname "Closca SFTP" -srcfolder "$work/image" -fs HFS+ -format UDZO "$image"
 
 echo

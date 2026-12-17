@@ -1,4 +1,6 @@
 // swift-tools-version: 6.4
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
 
 import PackageDescription
 

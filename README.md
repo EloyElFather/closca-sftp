@@ -66,4 +66,8 @@ Bug reports and ideas are welcome in the [issues](https://github.com/EloyElFathe
 
 ## License
 
-GPLv3. The name and the icon are not part of the license: a fork has to use its own.
+Copyright (C) 2026 Eloy Rastrero.
+
+Licensed under the GNU General Public License, version 3 only (GPL-3.0-only). See [LICENSE](LICENSE). It comes with no warranty.
+
+The name and the icon are not part of the license: a fork has to use its own, and keep the copyright notices.

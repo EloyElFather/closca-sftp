@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// An error in the conversation with the SFTP server.
 public enum SFTPError: Error, Equatable {
     /// The server speaks a protocol version other than 3.

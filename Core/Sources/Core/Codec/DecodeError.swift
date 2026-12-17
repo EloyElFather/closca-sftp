@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// An error thrown when a packet cannot be decoded.
 public enum DecodeError: Error, Equatable {
     /// The packet ended before the expected data.

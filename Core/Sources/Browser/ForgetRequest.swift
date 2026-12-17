@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Core
 
 /// Saved secrets to forget, as the person is asked about them: the accounts of passwords and the keys of passphrases.

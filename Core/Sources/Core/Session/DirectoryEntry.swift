@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// A file in a directory listing, with a name that is safe to join to a path.
 public struct DirectoryEntry: Equatable, Sendable {
     public var name: FileName

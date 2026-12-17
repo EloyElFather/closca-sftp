@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// What a person asks to connect to: the target chosen, and what a saved site sets on its own.
 public struct ConnectionRequest: Equatable, Sendable {
     /// Where to connect, as chosen: a host, an alias of the `ssh` configuration or a typed place.

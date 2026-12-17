@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// How OPEN opens a file, as the flags of SFTP v3 say it.
 public struct OpenFlags: OptionSet, Equatable, Sendable {
     public let rawValue: UInt32

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The closed list of options the configuration of `ssh` may set, and the rule each value has to pass.
 ///
 /// What `ssh -G` writes for the place asked is compared with what it writes without any

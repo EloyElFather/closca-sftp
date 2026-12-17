@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Darwin
 
 /// The system calls a transport makes on its pipes, with the checks and retries they need.

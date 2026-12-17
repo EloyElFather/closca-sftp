@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Reads what `ssh -G` writes: one option a line, its name, a space and its value.
 ///
 /// The configuration it comes from may have been written by another program, so the output

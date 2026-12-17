@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The name of one file inside a directory, checked to be safe to join to a path.
 ///
 /// Names come from the server as bytes. A name that is empty, `.` or `..`, or that

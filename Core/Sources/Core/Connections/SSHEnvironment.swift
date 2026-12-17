@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Foundation
 
 /// The environment `ssh` runs with, made from nothing: no variable of this program reaches it but the socket of the key agent.

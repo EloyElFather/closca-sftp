@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// How much a transfer asks of the server at once: the bytes of each READ and WRITE, and how many files it keeps open.
 public struct SFTPLimits: Equatable, Sendable {
     /// What every SFTP v3 server must accept, used when a server does not say its limits.

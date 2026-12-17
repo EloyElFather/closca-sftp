@@ -273,6 +273,7 @@
 				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "The local pane shows the contents of the folders you open.";
 				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "The local pane shows the contents of the folders you open.";
 				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "The local pane shows the contents of the folders you open.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Eloy Rastrero.\nFree software under the GNU GPLv3.\nNo warranty.";
 				INFOPLIST_KEY_NSNetworkVolumesUsageDescription = "The local pane shows the contents of the folders you open.";
 				INFOPLIST_KEY_NSRemovableVolumesUsageDescription = "The local pane shows the contents of the folders you open.";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -300,6 +301,7 @@
 				INFOPLIST_KEY_NSDesktopFolderUsageDescription = "The local pane shows the contents of the folders you open.";
 				INFOPLIST_KEY_NSDocumentsFolderUsageDescription = "The local pane shows the contents of the folders you open.";
 				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "The local pane shows the contents of the folders you open.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Eloy Rastrero.\nFree software under the GNU GPLv3.\nNo warranty.";
 				INFOPLIST_KEY_NSNetworkVolumesUsageDescription = "The local pane shows the contents of the folders you open.";
 				INFOPLIST_KEY_NSRemovableVolumesUsageDescription = "The local pane shows the contents of the folders you open.";
 				LD_RUNPATH_SEARCH_PATHS = (

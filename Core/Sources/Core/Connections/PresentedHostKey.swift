@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The key a `ssh` said the server presented: its type and its fingerprint, each with the shape `ssh` gives it.
 ///
 /// It comes from the helper `ssh` runs as its `KnownHostsCommand`, before any question. The server chooses the key,

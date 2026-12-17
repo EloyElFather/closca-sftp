@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Darwin
 
 /// A hash of bytes that is the same in every run of the program, unlike `Hasher`, so that a name made from it can be found again.

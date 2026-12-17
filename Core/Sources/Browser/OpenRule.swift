@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Core
 
 /// Decides what opening a file of the server does, from its name, its kind and its first bytes; it asks macOS nothing.

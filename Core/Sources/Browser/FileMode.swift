@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Reads the POSIX mode of a file: what kind of file it is and who may do what with it.
 public enum FileMode {
     private static let typeMask: UInt32 = 0o170000

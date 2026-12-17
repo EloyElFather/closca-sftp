@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Darwin
 
 /// Downloads one file of the server into a folder of this Mac, through a partial file that is put in its place at the end.

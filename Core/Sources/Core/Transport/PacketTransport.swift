@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// A channel that carries whole SFTP packets to a server and back.
 public protocol PacketTransport: AnyObject {
     /// Sends a packet, given without its length.

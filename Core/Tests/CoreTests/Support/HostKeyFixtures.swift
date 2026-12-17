@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Public keys made once for the tests, with their fingerprints as `ssh-keygen -l -E sha256` gives them.
 ///
 /// No server has them: they only fill files of known hosts and stand for the key a server presented.

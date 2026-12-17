@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// A message sent from the client to the server.
 ///
 /// Paths and handles are bytes: SFTP v3 does not define a text encoding.

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// What a person types to connect: `[user@]host[:port]`, or an `sftp://` address with a folder to start in.
 ///
 /// A password never goes in an address: one with a password is refused, with any scheme or none, and

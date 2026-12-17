@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Splits a stream of bytes into lines, never holding more than one line of bounded length.
 ///
 /// It does no input or output: bytes are given to it as they arrive and it returns

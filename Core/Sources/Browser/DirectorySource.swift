@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Core
 
 /// Where the rows of a pane come from, and what can be changed there: the directories of this Mac or of the server.

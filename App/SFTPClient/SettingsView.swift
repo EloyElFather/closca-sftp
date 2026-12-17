@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import SwiftUI
 
 /// The settings of the app (Command-Comma): the text editor files of the server and scripts open with.

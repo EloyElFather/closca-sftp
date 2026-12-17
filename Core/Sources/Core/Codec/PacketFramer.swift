@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// Splits the stream of bytes coming from the server into SFTP packets.
 ///
 /// An SFTP packet is a 4-byte big-endian length followed by that many bytes.

@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The server a copy belongs to: the accounts the configuration resolved, and the key the server presented.
 ///
 /// Its `==` compares every part, a `nil` key with a `nil` key too: it is for tests and the log. Whether two are the

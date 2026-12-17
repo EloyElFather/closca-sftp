@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 import Darwin
 
 /// Uploads one file of this Mac into a folder of the server, through a temporary file that replaces the destination in one step.

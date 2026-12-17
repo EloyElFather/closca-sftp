@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The attributes of a file, as sent by the server.
 ///
 /// Every field is optional: the server sends only the ones it knows.

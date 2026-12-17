@@ -1,3 +1,6 @@
+// Copyright (C) 2026 Eloy Rastrero
+// SPDX-License-Identifier: GPL-3.0-only
+
 /// The last lines a process wrote, up to a fixed number of bytes.
 struct RecentLines {
     /// The most that is kept, in bytes.
