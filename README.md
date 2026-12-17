@@ -9,6 +9,8 @@
   </p>
 </div>
 
+![The window of Closca: this Mac on the left, the server on the right, and the transfers below](docs/screenshot.png)
+
 Your Mac on one side, the server on the other. Copy files between them, edit files of the server with your own editor, and keep working while transfers run.
 
 It connects with the `ssh` that comes with macOS, so your keys, agent, `known_hosts` and the hosts of `~/.ssh/config` are the ones you already use.
