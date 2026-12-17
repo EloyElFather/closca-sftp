@@ -1296,8 +1296,8 @@ final class WindowContext {
     }
 
     // Opens files of this Mac: with the app given or, without one, a script or a program, or a file whose app runs
-    // scripts, with the text editor, so that it never runs, and anything else with the app macOS has for it. More than
-    // `OpenRule.askAboveCount` files ask first.
+    // scripts, with the text editor, so that it never runs; a text file macOS has no app for, with the text editor
+    // too; and anything else with the app macOS has for it. More than `OpenRule.askAboveCount` files ask first.
     private func openFiles(_ paths: [FilePath], with app: URL?) async {
         guard !paths.isEmpty else {
             return
@@ -1314,11 +1314,13 @@ final class WindowContext {
         }
         // Each file is looked at once: what it is when looked at decides how it opens. A file macOS would give to a
         // terminal goes to the editor too, whatever its type says.
-        let runnable = files.map { file in
-            isRunnable(file.url) || opener.applications(toOpen: file.url).preferred.map { EditorChoice.runsScripts($0) } == true
+        let forEditor = files.map { file in
+            let preferred = opener.applications(toOpen: file.url).preferred
+            return isRunnable(file.url) || preferred.map { EditorChoice.runsScripts($0) } == true
+                || (preferred == nil && Self.startsAsText(file.url))
         }
-        let scripts = zip(files, runnable).filter { $0.1 }.map(\.0)
-        let others = zip(files, runnable).filter { !$0.1 }.map(\.0)
+        let scripts = zip(files, forEditor).filter { $0.1 }.map(\.0)
+        let others = zip(files, forEditor).filter { !$0.1 }.map(\.0)
         if !scripts.isEmpty, let editor = await editors.editor(asking: window),
            await !opener.open(scripts.map(\.url), with: editor), let first = scripts.first {
             cannotOpen(first.path, hasApp: true)
@@ -1332,6 +1334,18 @@ final class WindowContext {
         if let failed {
             cannotOpen(failed.path, hasApp: failed.hasApp)
         }
+    }
+
+    // Tells whether a file of this Mac starts as text, by its first bytes: a file that cannot be read does not.
+    private static func startsAsText(_ file: URL) -> Bool {
+        guard let handle = try? FileHandle(forReadingFrom: file) else {
+            return false
+        }
+        defer { try? handle.close() }
+        guard let start = try? handle.read(upToCount: OpenRule.sniffLength) else {
+            return false
+        }
+        return OpenRule.isText(Array(start))
     }
 
     // Asks before opening many files at once, in one sheet, with Cancel as the default button.
