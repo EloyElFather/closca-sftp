@@ -1,58 +1,65 @@
-<p align="center">
+<div align="center">
   <img src="App/SFTPClient/Assets.xcassets/AppIcon.appiconset/icon-256.png" width="128" height="128" alt="Closca SFTP icon">
-</p>
+  <h1>Closca SFTP</h1>
+  <p>Dual-pane SFTP client for macOS. Native and open source.</p>
+  <p>
+    <a href="https://github.com/EloyElFather/closca-sftp/releases/latest"><img src="https://img.shields.io/github/v/release/EloyElFather/closca-sftp?style=flat-square&label=download" alt="Latest release"></a>
+    <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-lightgrey?style=flat-square" alt="macOS, Apple Silicon">
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/EloyElFather/closca-sftp?style=flat-square" alt="License"></a>
+  </p>
+</div>
 
-# Closca SFTP
+Your Mac on one side, the server on the other. Copy files between them, edit files of the server with your own editor, and keep working while transfers run.
 
-Dual-pane SFTP client for macOS. Native and open source.
+It connects with the `ssh` that comes with macOS, so your keys, agent, `known_hosts` and the hosts of `~/.ssh/config` are the ones you already use.
 
-Local files on one side, the server on the other. It connects through the `ssh` that comes with macOS, so your keys, agent and `known_hosts` are the ones you already use. SFTP only.
-
-From `~/.ssh/config` it takes the host names and the options that say where and how to connect: host, user, port, keys, algorithms and one jump host. It does not apply anything that runs a command or opens a tunnel, such as `ProxyCommand` or forwardings; if your configuration sets one, the log of the connection says so.
-
-This is a beta. It has been tested only on macOS 27, on Apple Silicon.
+> This is a beta. It has been tested only on macOS 27, on Apple Silicon.
 
 ## Install
 
-Download the `.dmg` from [Releases](../../releases), open it and drag the app to Applications.
+**Download.** Get the `.dmg` from [Releases](https://github.com/EloyElFather/closca-sftp/releases/latest), open it and drag Closca to Applications.
 
-The app is not notarized by Apple, because that needs a paid developer account. The first time, macOS will refuse to open it: go to System Settings > Privacy & Security and choose Open Anyway. You only do this once per version.
-
-Each release lists the SHA-256 of its `.dmg`, and the same value is written in the annotation of its git tag (`git tag -n99 v0.1.0`). Check it before opening:
-
-```
-shasum -a 256 closca-sftp-0.1.0.dmg
-```
-
-With Homebrew, if you prefer it:
+**Or with Homebrew.**
 
 ```
 brew tap eloyelfather/closca && brew trust eloyelfather/closca && brew install closca-sftp
 ```
 
-It installs the same `.dmg`, so macOS shows the same warning the first time. Update later with `brew upgrade closca-sftp`.
+### The first time you open it
 
-After an update, macOS may ask for your Mac password before the app can read a password it saved in the keychain. That is also because the app is not signed with a paid account.
+macOS refuses to open the app, because it is not notarized by Apple: that needs a paid developer account.
+
+1. Open **System Settings > Privacy & Security**.
+2. Scroll down and choose **Open Anyway**.
+
+You do this once per version.
+
+## Good to know
+
+- **SFTP only.** No FTP, FTPS, S3 or WebDAV.
+- **Saved passwords** go to the macOS keychain. After an update, macOS asks for your Mac password once before the app can read them.
+- **Your `~/.ssh/config`** is read for host, user, port, keys, algorithms and one jump host. Options that run a command or open a tunnel, such as `ProxyCommand` or forwardings, are not applied; the log of the connection says so.
+- **To check a download**, compare `shasum -a 256` of the `.dmg` with the value in the release notes. The same value is in the annotation of the git tag.
 
 ## Build
 
 You need Xcode. Tested with Xcode 27.
 
 ```
-git clone https://github.com/eloyelfather/closca-sftp.git
+git clone https://github.com/EloyElFather/closca-sftp.git
 cd closca-sftp
 scripts/package.sh
 ```
 
-The disk image is left in `dist/`. Building twice does not give the same bytes yet, so your image will not have the SHA-256 of the release. To work on it, open `App/SFTPClient.xcodeproj`. The engine is the Swift package in `Core/`, and its tests run with `swift test`.
+The disk image is left in `dist/`. To work on the code, open `App/SFTPClient.xcodeproj`. The engine is the Swift package in `Core/`; its tests run with `swift test`.
 
 ## Security
 
-See [SECURITY.md](SECURITY.md) to report a vulnerability.
+See [SECURITY.md](SECURITY.md) to report a vulnerability and for what the app does and does not do.
 
 ## Contributing
 
-Bug reports and ideas are welcome in the issues. I don't take code changes from outside for now.
+Bug reports and ideas are welcome in the [issues](https://github.com/EloyElFather/closca-sftp/issues). I don't take code changes from outside for now.
 
 ## License
 
