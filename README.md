@@ -20,6 +20,14 @@ Each release lists the SHA-256 of its `.dmg`, and the same value is written in t
 shasum -a 256 closca-sftp-0.1.0.dmg
 ```
 
+With Homebrew, if you prefer it:
+
+```
+brew tap eloyelfather/closca && brew trust eloyelfather/closca && brew install closca-sftp
+```
+
+It installs the same `.dmg`, so macOS shows the same warning the first time. Update later with `brew upgrade closca-sftp`.
+
 After an update, macOS may ask for your Mac password before the app can read a password it saved in the keychain. That is also because the app is not signed with a paid account.
 
 ## Build
